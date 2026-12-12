@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leonlopeguitar.github.io/guitar/sitemap.xml
